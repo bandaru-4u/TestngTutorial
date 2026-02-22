@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Loan Department]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="HomeLoan(failed)">
+    <classes>
+      <class name="Test.Day4">
+        <methods>
+          <include name="WebloginHomeLoan"/>
+        </methods>
+      </class> <!-- Test.Day4 -->
+    </classes>
+  </test> <!-- HomeLoan(failed) -->
+</suite> <!-- Failed suite [Loan Department] -->
